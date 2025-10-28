@@ -1,0 +1,5 @@
+{
+  "name": "AI Long-Form Script Generator",
+  "description": "An application that expands a short script or summary into a full, long-form narrative script based on a structured master prompt. It uses the Gemini API to generate the content part-by-part in a conversational manner.",
+  "requestFramePermissions": []
+}
